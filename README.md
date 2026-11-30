@@ -1,4 +1,4 @@
-# Vibe Project Harness
+# Vibe Coding Harness
 
 Describe an idea. Refine it with your coding agent. Build a small, tested product one sprint at a time — with a clean Next.js frontend, managed Supabase, useful notes and readable Git history.
 
