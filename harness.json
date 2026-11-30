@@ -1,0 +1,9 @@
+{
+  "templateVersion": "1.0.0",
+  "projectName": null,
+  "initialized": false,
+  "architecture": "next-static-supabase",
+  "mergeStrategy": "merge",
+  "notebookMaxLines": 120,
+  "notebookMaxBytes": 8192
+}

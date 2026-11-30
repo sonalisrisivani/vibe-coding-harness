@@ -1,0 +1,6 @@
+CURRENT: Awaiting project idea.
+NEXT: Read docs/STATE.md, inspect Git, follow discovery playbook.
+FACTS: No database or deployment provisioned. Starter builds without cloud credentials.
+TEMP TODO:
+- Replace these notes with useful observations as work proceeds.
+Keep <=120 lines / 8 KB. Durable facts belong in docs. No secrets or reasoning transcripts.

@@ -1,0 +1,5 @@
+---
+description: Project harness entry point
+alwaysApply: true
+---
+Read and follow the root AGENTS.md, then docs/STATE.md. Read other playbooks only when needed. Do not duplicate or override the root workflow.
