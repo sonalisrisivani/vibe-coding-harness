@@ -4,7 +4,43 @@ Describe an idea. Refine it with your coding agent. Build a small, tested produc
 
 This repository contains a working static Next.js starter **and** an agent workflow. Markdown does not run an agent by itself: use Codex, Claude Code, Cursor, Copilot, or another coding agent with filesystem/terminal access. Tool availability and permissions determine which cloud actions it can perform.
 
-## Start your next project
+## Before you share your idea
+
+Paste this into a coding agent with terminal/filesystem access from a workspace where you want the new project. You do not need to clone anything yourself. It asks for a project name first, prepares a fresh repository, then asks for your idea.
+
+```text
+Set up a new project using this GitHub template:
+https://github.com/sonalisrisivani/vibe-coding-harness
+
+Before asking for my idea, ask only what to name the project if I have not
+already supplied a name. Default the new repository to private unless I
+request public. Use my connected GitHub account or authenticated GitHub CLI;
+if authentication is missing, guide me through sign-in without asking me to
+paste credentials into chat.
+
+Create a NEW repository from the template's default branch, then clone that
+new repository into a new folder in my workspace. Preserve existing folders
+and never push project work to the template repository. Verify that origin
+points to my new repository. If the name already exists, ask whether to resume
+that project or choose another name; do not overwrite it.
+
+Inside the clone, read AGENTS.md and docs/STATE.md. Follow the harness setup,
+install the locked dependencies, run doctor, initialize the project name,
+and create the local notebook. Record the verified repository and setup
+status in the project docs, and commit setup changes on a setup branch.
+Do not create a Supabase project, deploy, or implement product features yet.
+If a tool or permission is missing, explain the exact blocker; never claim
+to have created or cloned something that you could not verify.
+
+When setup is ready, tell me the repository URL and local folder, then ask:
+“What is your project idea?” Wait for my answer. After I share it, refine it
+with me, suggest useful improvements, agree on the MVP, and follow the
+harness to plan and build one sprint at a time.
+```
+
+Creating from the template and cloning the new repository keeps each project's history and remote separate. The manual alternative is below.
+
+## Start your next project manually
 
 1. Click **Use this template → Create a new repository** on GitHub. Choose only the default branch. This gives each project its own history. Clone the new repository, not the reusable template itself.
 2. Open the clone in your coding agent. Paste the prompt below with your idea.
